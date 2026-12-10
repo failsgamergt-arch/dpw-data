@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T21:26:16.241Z",
+  "updated": "2026-12-10T15:56:11.499Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -31,6 +31,1447 @@
     "URBAN ZONE"
   ],
   "days": {
+    "2026-11-30": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "PRO LATIN": [
+        {
+          "name": "Pro Latin 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 29 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "EUROPA REMIX": [
+        {
+          "name": "Europa Remix 28 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN BOX": [
+        {
+          "name": "Latin Box 28 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ROMPE DISCOTECA": [
+        {
+          "name": "Rompe Discoteca 28 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 28 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 28 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-27": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 27 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-26": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-25": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ROMPE DISCOTECA": [
+        {
+          "name": "Rompe Discoteca 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-24": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ROMPE DISCOTECA": [
+        {
+          "name": "Rompe Discoteca 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-23": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 23 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-21": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 21 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-20": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "EUROPA REMIX": [
+        {
+          "name": "Europa Remix 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ROMPE DISCOTECA": [
+        {
+          "name": "Rompe Discoteca 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-19": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ROMPE DISCOTECA": [
+        {
+          "name": "Rompe Discoteca 19 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-18": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "EXTENDED LATINO": [
+        {
+          "name": "Extended Latino 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN BOX": [
+        {
+          "name": "Latin Box 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-17": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "INTENSA MUSIC": [
+        {
+          "name": "Intensa Music 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-14": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-13": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "PRO LATIN": [
+        {
+          "name": "Pro Latin 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 13 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-11": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ROMPE DISCOTECA": [
+        {
+          "name": "Rompe Discoteca 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-09": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "EUROPA REMIX": [
+        {
+          "name": "Europa Remix 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-07": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ROMPE DISCOTECA": [
+        {
+          "name": "Rompe Discoteca 07 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-06": {
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 06 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 06 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 06 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-05": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-04": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-03": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM LATINO": [
+        {
+          "name": "Bpm Latino 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY LATINO": [
+        {
+          "name": "Dj City Latino 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
+    "2026-11-01": {
+      "BEATFREAKZ": [
+        {
+          "name": "Beatfreakz 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BEEZO BEEHIVE": [
+        {
+          "name": "Beezo BeeHive 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "BPM SUPREME": [
+        {
+          "name": "Bpm Supreme 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CLUB KILLERS": [
+        {
+          "name": "Club Killers 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CRACK 4 DJS": [
+        {
+          "name": "Crack 4 DJs 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "CROOKLYN CLAN": [
+        {
+          "name": "Crooklyn Clan 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DA ZONE": [
+        {
+          "name": "Da Zone 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DIGITAL MUSIC": [
+        {
+          "name": "Digital Music Pool 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "DJ CITY": [
+        {
+          "name": "Dj City 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HEADLINER": [
+        {
+          "name": "Headliner Music Club 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN REMIXES": [
+        {
+          "name": "Latin Remixes 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "REMIX PLANET": [
+        {
+          "name": "Remix Planet 01 11 2026 - Dj Pool World [DPW]"
+        }
+      ]
+    },
     "2026-10-31": {
       "AREYOUKIDY": [
         {
