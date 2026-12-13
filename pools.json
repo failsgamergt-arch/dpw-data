@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T09:58:04.654Z",
+  "updated": "2026-12-13T15:25:57.964Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -6748,5 +6748,19 @@
         }
       ]
     }
-  }
+  },
+  "hidden": [
+    {
+      "artist": "EXTENDED LATINO",
+      "month": "2026-11"
+    },
+    {
+      "artist": "INTENSA MUSIC",
+      "month": "2026-11"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11"
+    }
+  ]
 }
