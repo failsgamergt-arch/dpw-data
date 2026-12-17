@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T12:59:05.069Z",
+  "updated": "2026-12-17T11:48:39.726Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -67,14 +67,39 @@
           "name": "Digital Music Pool 30 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "DIRTY SOUNDS": [
+        {
+          "name": "Dirty Sounds 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "ELITE REMIX": [
+        {
+          "name": "Elite Remix 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "HEADLINER": [
         {
           "name": "Headliner Music Club 30 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "LATIN BOX": [
+        {
+          "name": "Latin Box 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "REMIX PLANET": [
         {
           "name": "Remix Planet 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "URBAN ZONE": [
+        {
+          "name": "Urban Zone 30 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -6760,11 +6785,43 @@
     },
     {
       "artist": "LATIN BOX",
-      "month": "2026-11"
+      "month": "2026-11-18"
+    },
+    {
+      "artist": "LATIN BOX",
+      "month": "2026-11-28"
     },
     {
       "artist": "UNLIMITED LATIN",
-      "month": "2026-11"
+      "month": "2026-11-05"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11-09"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11-11"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11-13"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11-17"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11-18"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11-25"
+    },
+    {
+      "artist": "UNLIMITED LATIN",
+      "month": "2026-11-28"
     }
   ]
 }
