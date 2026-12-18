@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T18:43:33.605Z",
+  "updated": "2026-12-18T19:31:24.694Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -825,6 +825,11 @@
           "name": "Remix Planet 30 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 30 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "UNLIMITED LATIN": [
         {
           "name": "Unlimited Latin 30 11 2026 - Dj Pool World [DPW]"
@@ -937,6 +942,12 @@
       "THEMASHUP": [
         {
           "name": "TheMashUp 28 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp - Latin 28 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp - Toilet Break 28 11 2026 - Dj Pool World [DPW]"
         }
       ],
       "UNLIMITED LATIN": [
@@ -1020,6 +1031,11 @@
         {
           "name": "Remix Planet 27 11 2026 - Dj Pool World [DPW]"
         }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 27 11 2026 - Dj Pool World [DPW]"
+        }
       ]
     },
     "2026-11-26": {
@@ -1076,6 +1092,11 @@
       "REMIX PLANET": [
         {
           "name": "Remix Planet 26 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 26 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -1150,6 +1171,11 @@
           "name": "Rompe Discoteca 25 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 25 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "UNLIMITED LATIN": [
         {
           "name": "Unlimited Latin 25 11 2026 - Dj Pool World [DPW]"
@@ -1220,6 +1246,11 @@
       "ROMPE DISCOTECA": [
         {
           "name": "Rompe Discoteca 24 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 24 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -1360,6 +1391,17 @@
         {
           "name": "Remix Planet 21 11 2026 - Dj Pool World [DPW]"
         }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp - Latin 21 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp - Toilet Break 21 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp 21 11 2026 - Dj Pool World [DPW]"
+        }
       ]
     },
     "2026-11-20": {
@@ -1446,6 +1488,11 @@
       "ROMPE DISCOTECA": [
         {
           "name": "Rompe Discoteca 20 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 20 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -1534,6 +1581,11 @@
         {
           "name": "Rompe Discoteca 19 11 2026 - Dj Pool World [DPW]"
         }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 19 11 2026 - Dj Pool World [DPW]"
+        }
       ]
     },
     "2026-11-18": {
@@ -1610,6 +1662,11 @@
       "REMIX PLANET": [
         {
           "name": "Remix Planet 18 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 18 11 2026 - Dj Pool World [DPW]"
         }
       ],
       "UNLIMITED LATIN": [
@@ -1689,6 +1746,11 @@
           "name": "Remix Planet 17 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 17 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "UNLIMITED LATIN": [
         {
           "name": "Unlimited Latin 17 11 2026 - Dj Pool World [DPW]"
@@ -1699,6 +1761,11 @@
       "AREYOUKIDY": [
         {
           "name": "AreYouKidy 16 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 16 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -1761,6 +1828,17 @@
       "REMIX PLANET": [
         {
           "name": "Remix Planet 14 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp - Latin 14 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp - Toilet Break 14 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp 14 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -1861,6 +1939,11 @@
         {
           "name": "MP3 Mixes Pool 12 11 2026 - Dj Pool World [DPW]"
         }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 12 11 2026 - Dj Pool World [DPW]"
+        }
       ]
     },
     "2026-11-11": {
@@ -1934,6 +2017,11 @@
           "name": "Rompe Discoteca 11 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 11 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "UNLIMITED LATIN": [
         {
           "name": "Unlimited Latin 11 11 2026 - Dj Pool World [DPW]"
@@ -1944,6 +2032,11 @@
       "AREYOUKIDY": [
         {
           "name": "AreYouKidy 10 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 10 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -2016,6 +2109,11 @@
       "REMIX PLANET": [
         {
           "name": "Remix Planet 09 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 09 11 2026 - Dj Pool World [DPW]"
         }
       ],
       "UNLIMITED LATIN": [
@@ -2099,6 +2197,17 @@
         {
           "name": "Rompe Discoteca 07 11 2026 - Dj Pool World [DPW]"
         }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp - Latin 07 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp - Toilet Break 07 11 2026 - Dj Pool World [DPW]"
+        },
+        {
+          "name": "TheMashUp 07 11 2026 - Dj Pool World [DPW]"
+        }
       ]
     },
     "2026-11-06": {
@@ -2120,6 +2229,11 @@
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 06 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 06 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -2194,6 +2308,11 @@
           "name": "Remix Planet 05 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 05 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "UNLIMITED LATIN": [
         {
           "name": "Unlimited Latin 05 11 2026 - Dj Pool World [DPW]"
@@ -2259,6 +2378,11 @@
       "REMIX PLANET": [
         {
           "name": "Remix Planet 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 04 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
@@ -2332,6 +2456,11 @@
         {
           "name": "Remix Planet 03 11 2026 - Dj Pool World [DPW]"
         }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 03 11 2026 - Dj Pool World [DPW]"
+        }
       ]
     },
     "2026-11-02": {
@@ -2343,6 +2472,11 @@
       "MP3 MIXES POOL": [
         {
           "name": "MP3 Mixes Pool 02 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "THEMASHUP": [
+        {
+          "name": "TheMashUp 02 11 2026 - Dj Pool World [DPW]"
         }
       ]
     },
