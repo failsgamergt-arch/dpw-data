@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T17:50:48.618Z",
+  "updated": "2026-12-21T20:10:32.179Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -7692,6 +7692,144 @@
     }
   ],
   "packs": [
+    {
+      "id": "2team-2teamdjs-remixes-2010-vol-1",
+      "col": "2TEAMDJS",
+      "cat": "2010",
+      "name": "2Teamdjs Remixes 2010 Vol.1 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2010-vol-2",
+      "col": "2TEAMDJS",
+      "cat": "2010",
+      "name": "2Teamdjs Remixes 2010 Vol.2 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-rumbamania-2010-by-2teamdjs",
+      "col": "2TEAMDJS",
+      "cat": "2010",
+      "name": "Rumbamania 2010 by 2Teamdjs - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2011-vol-1",
+      "col": "2TEAMDJS",
+      "cat": "2011",
+      "name": "2Teamdjs Remixes 2011 Vol.1 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2011-vol-2",
+      "col": "2TEAMDJS",
+      "cat": "2011",
+      "name": "2Teamdjs Remixes 2011 Vol.2 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-miami-beach-mix-the-compilation-2011-by-2teamdjs-3cds",
+      "col": "2TEAMDJS",
+      "cat": "2011",
+      "name": "Miami Beach Mix The Compilation 2011 by 2Teamdjs (3CDS) - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2012-2013",
+      "col": "2TEAMDJS",
+      "cat": "2012",
+      "name": "2Teamdjs Remixes 2012-2013 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-disco-verano-2012-by-2teamdjs",
+      "col": "2TEAMDJS",
+      "cat": "2012",
+      "name": "Disco Verano 2012 by 2Teamdjs - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2014",
+      "col": "2TEAMDJS",
+      "cat": "2014",
+      "name": "2Teamdjs Remixes 2014 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-the-compilation-2012-2014-2cds",
+      "col": "2TEAMDJS",
+      "cat": "2014",
+      "name": "2Teamdjs The Compilation 2012-2014 2CDS - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-pack-remixes-2teamdjs-2014",
+      "col": "2TEAMDJS",
+      "cat": "2014",
+      "name": "Pack Remixes 2teamdjs 2014 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-no-pares-de-bailar-2015",
+      "col": "2TEAMDJS",
+      "cat": "2015",
+      "name": "2Teamdjs - No Pares de Bailar 2015 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2015",
+      "col": "2TEAMDJS",
+      "cat": "2015",
+      "name": "2Teamdjs Remixes 2015 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-pack-2teamdjs-navidad-2015",
+      "col": "2TEAMDJS",
+      "cat": "2015",
+      "name": "Pack 2teamdjs Navidad 2015 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2016",
+      "col": "2TEAMDJS",
+      "cat": "2016",
+      "name": "2Teamdjs Remixes 2016 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-pack-octubre-2017-vol-1",
+      "col": "2TEAMDJS",
+      "cat": "2017",
+      "name": "2Teamdjs Pack Octubre 2017 Vol.1 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-pack-septiembre-2017-vol-1",
+      "col": "2TEAMDJS",
+      "cat": "2017",
+      "name": "2Teamdjs Pack Septiembre 2017 Vol.1 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-pack-septiembre-2017-vol-2",
+      "col": "2TEAMDJS",
+      "cat": "2017",
+      "name": "2Teamdjs Pack Septiembre 2017 Vol.2 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-pack-septiembre-2017-vol-3",
+      "col": "2TEAMDJS",
+      "cat": "2017",
+      "name": "2Teamdjs Pack Septiembre 2017 Vol.3 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-pack-septiembre-2017-vol-4",
+      "col": "2TEAMDJS",
+      "cat": "2017",
+      "name": "2Teamdjs Pack Septiembre 2017 Vol.4 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-pack-septiembre-2017-vol-5",
+      "col": "2TEAMDJS",
+      "cat": "2017",
+      "name": "2Teamdjs Pack Septiembre 2017 Vol.5 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2017",
+      "col": "2TEAMDJS",
+      "cat": "2017",
+      "name": "2Teamdjs Remixes 2017 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-varios",
+      "col": "2TEAMDJS",
+      "cat": "VARIOS",
+      "name": "2Teamdjs Remixes Varios - Dj Pool World [DPW]"
+    },
     {
       "id": "djnev-anuel-aa-las-leyendas-nunca-mueren-pack-remixes-dj-nev",
       "col": "DJ NEV",
