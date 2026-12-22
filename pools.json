@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T20:10:32.179Z",
+  "updated": "2026-12-22T11:04:47.522Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -7705,6 +7705,12 @@
       "name": "2Teamdjs Remixes 2010 Vol.2 - Dj Pool World [DPW]"
     },
     {
+      "id": "2team-2teamdjs-remixes-2010-vol-3",
+      "col": "2TEAMDJS",
+      "cat": "2010",
+      "name": "2Teamdjs Remixes 2010 Vol.3 - Dj Pool World [DPW]"
+    },
+    {
       "id": "2team-rumbamania-2010-by-2teamdjs",
       "col": "2TEAMDJS",
       "cat": "2010",
@@ -7721,6 +7727,12 @@
       "col": "2TEAMDJS",
       "cat": "2011",
       "name": "2Teamdjs Remixes 2011 Vol.2 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2011-vol-3",
+      "col": "2TEAMDJS",
+      "cat": "2011",
+      "name": "2Teamdjs Remixes 2011 Vol.3 - Dj Pool World [DPW]"
     },
     {
       "id": "2team-miami-beach-mix-the-compilation-2011-by-2teamdjs-3cds",
@@ -7823,6 +7835,18 @@
       "col": "2TEAMDJS",
       "cat": "2017",
       "name": "2Teamdjs Remixes 2017 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2023",
+      "col": "2TEAMDJS",
+      "cat": "2023",
+      "name": "2Teamdjs Remixes 2023 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-2teamdjs-remixes-2024",
+      "col": "2TEAMDJS",
+      "cat": "2024",
+      "name": "2Teamdjs Remixes 2024 - Dj Pool World [DPW]"
     },
     {
       "id": "2team-2teamdjs-remixes-varios",
