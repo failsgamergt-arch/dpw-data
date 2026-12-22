@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T11:04:47.522Z",
+  "updated": "2026-12-22T12:46:53.896Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -7709,6 +7709,18 @@
       "col": "2TEAMDJS",
       "cat": "2010",
       "name": "2Teamdjs Remixes 2010 Vol.3 - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-disco-verano-2010-by-2teamdjs",
+      "col": "2TEAMDJS",
+      "cat": "2010",
+      "name": "Disco Verano 2010 by 2Teamdjs - Dj Pool World [DPW]"
+    },
+    {
+      "id": "2team-remember-80-90-00-by-2teamdjs-2010",
+      "col": "2TEAMDJS",
+      "cat": "2010",
+      "name": "Remember 80-90-00 by 2Teamdjs 2010 - Dj Pool World [DPW]"
     },
     {
       "id": "2team-rumbamania-2010-by-2teamdjs",
