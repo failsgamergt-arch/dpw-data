@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T11:15:28.393Z",
+  "updated": "2026-12-24T11:15:37.233Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -19,6 +19,7 @@
     "EUROPA REMIX",
     "EXTENDED LATINO",
     "HEADLINER",
+    "HYPECLOUD",
     "INTENSA MUSIC",
     "LATIN BOX",
     "LATIN REMIXES",
@@ -2375,6 +2376,11 @@
           "name": "Headliner Music Club 04 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 04 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "REMIX PLANET": [
         {
           "name": "Remix Planet 04 11 2026 - Dj Pool World [DPW]"
@@ -2447,6 +2453,11 @@
           "name": "Headliner Music Club 03 11 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 03 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 03 11 2026 - Dj Pool World [DPW]"
@@ -2467,6 +2478,11 @@
       "AREYOUKIDY": [
         {
           "name": "AreYouKidy 02 11 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 02 11 2026 - Dj Pool World [DPW]"
         }
       ],
       "MP3 MIXES POOL": [
@@ -2622,6 +2638,11 @@
           "name": "Headliner Music Club 31 10 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud - Halloween 31 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 31 10 2026 - Dj Pool World [DPW]"
@@ -2661,6 +2682,11 @@
       "EXTENDED LATINO": [
         {
           "name": "Extended Latino 30 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 30 10 2026 - Dj Pool World [DPW]"
         }
       ],
       "THEMASHUP": [
@@ -2733,6 +2759,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 29 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 29 10 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN REMIXES": [
@@ -2825,6 +2856,11 @@
           "name": "Headliner Music Club 28 10 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 28 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 28 10 2026 - Dj Pool World [DPW]"
@@ -2915,6 +2951,11 @@
           "name": "Headliner Music Club 27 10 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 27 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN BOX": [
         {
           "name": "Latin Box 27 10 2026 - Dj Pool World [DPW]"
@@ -2995,6 +3036,11 @@
           "name": "Headliner Music Club 26 10 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 26 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 26 10 2026 - Dj Pool World [DPW]"
@@ -3020,6 +3066,11 @@
       "DJ CITY LATINO": [
         {
           "name": "Dj City Latino 24 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 24 10 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN REMIXES": [
@@ -3126,6 +3177,11 @@
           "name": "Headliner Music Club 23 10 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 23 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "INTENSA MUSIC": [
         {
           "name": "Intensa Music 23 10 2026 - Dj Pool World [DPW]"
@@ -3166,6 +3222,11 @@
       "AREYOUKIDY": [
         {
           "name": "AreYouKidy 22 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 22 10 2026 - Dj Pool World [DPW]"
         }
       ],
       "MP3 MIXES POOL": [
@@ -3818,6 +3879,11 @@
           "name": "Headliner Music Club 10 10 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 10 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 10 10 2026 - Dj Pool World [DPW]"
@@ -3849,6 +3915,11 @@
       "AREYOUKIDY": [
         {
           "name": "AreYouKidy 09 10 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 09 10 2026 - Dj Pool World [DPW]"
         }
       ],
       "MP3 MIXES POOL": [
@@ -4517,6 +4588,11 @@
           "name": "Headliner Music Club 28 09 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 28 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 28 09 2026 - Dj Pool World [DPW]"
@@ -4592,6 +4668,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 26 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 26 09 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN BOX": [
@@ -4895,6 +4976,11 @@
           "name": "Headliner Music Club 21 09 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 21 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 21 09 2026 - Dj Pool World [DPW]"
@@ -4950,6 +5036,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 19 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 19 09 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN BOX": [
@@ -5198,6 +5289,11 @@
           "name": "Headliner Music Club 14 09 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 14 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "REMIX PLANET": [
         {
           "name": "Remix Planet 14 09 2026 - Dj Pool World [DPW]"
@@ -5243,6 +5339,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 12 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 12 09 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN BOX": [
@@ -5321,6 +5422,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 11 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 11 09 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN REMIXES": [
@@ -5561,6 +5667,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 05 09 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 05 09 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN BOX": [
@@ -6019,6 +6130,11 @@
           "name": "Headliner Music Club 28 08 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 28 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 28 08 2026 - Dj Pool World [DPW]"
@@ -6099,6 +6215,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 27 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 27 08 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN REMIXES": [
@@ -6462,6 +6583,11 @@
           "name": "Headliner Music Club 21 08 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 21 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 21 08 2026 - Dj Pool World [DPW]"
@@ -6547,6 +6673,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 20 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 20 08 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN REMIXES": [
@@ -6890,6 +7021,11 @@
           "name": "Headliner Music Club 14 08 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 14 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "Latin Remixes 14 08 2026 - Dj Pool World [DPW]"
@@ -6975,6 +7111,11 @@
       "HEADLINER": [
         {
           "name": "Headliner Music Club 13 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 13 08 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN REMIXES": [
@@ -7333,6 +7474,11 @@
           "name": "Headliner Music Club 07 08 2026 - Dj Pool World [DPW]"
         }
       ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 07 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "LATIN REMIXES": [
         {
           "name": "LatinRemixes.com 07 08 2026 - Dj Pool World [DPW]"
@@ -7418,6 +7564,11 @@
       "EUROPA REMIX": [
         {
           "name": "Europa Remix 06 08 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 06 08 2026 - Dj Pool World [DPW]"
         }
       ],
       "LATIN REMIXES": [
