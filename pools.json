@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T12:01:51.820Z",
+  "updated": "2026-12-29T12:58:31.315Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -15107,6 +15107,12 @@
       "name": "2Teamdjs Mashups 2026 - Dj Pool World [DPW]"
     },
     {
+      "id": "2team-2teamdjs-pack-navidades-2026",
+      "col": "2TEAMDJS",
+      "cat": "2026",
+      "name": "2TEAMDJS PACK NAVIDADES 2026 - Dj Pool World [DPW]"
+    },
+    {
       "id": "2team-2teamdjs-remixes-2026-vol-1",
       "col": "2TEAMDJS",
       "cat": "2026",
@@ -15123,12 +15129,6 @@
       "col": "2TEAMDJS",
       "cat": "2026",
       "name": "2Teamdjs Remixes 2026 Vol.3 - Dj Pool World [DPW]"
-    },
-    {
-      "id": "2team-2teamdjs-remixes-2026-vol-4",
-      "col": "2TEAMDJS",
-      "cat": "2026",
-      "name": "2Teamdjs Remixes 2026 Vol.4 - Dj Pool World [DPW]"
     },
     {
       "id": "2team-2teamdjs-remixes-varios",
