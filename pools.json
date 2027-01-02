@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-02T09:02:55.947Z",
+  "updated": "2027-01-02T11:49:44.862Z",
   "artists": [
     "AREYOUKIDY",
     "BEATFREAKZ",
@@ -89,6 +89,11 @@
           "name": "Digital Music Pool 31 12 2026 - Dj Pool World [DPW]"
         }
       ],
+      "DIRTY SOUNDS": [
+        {
+          "name": "Dirty Sounds 31 12 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "DJ CITY": [
         {
           "name": "Dj City 31 12 2026 - Dj Pool World [DPW]"
@@ -99,6 +104,21 @@
           "name": "Dj City Latino 31 12 2026 - Dj Pool World [DPW]"
         }
       ],
+      "ELITE REMIX": [
+        {
+          "name": "Elite Remix 31 12 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "HYPECLOUD": [
+        {
+          "name": "Hypecloud 31 12 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "LATIN BOX": [
+        {
+          "name": "Latin Box 31 12 2026 - Dj Pool World [DPW]"
+        }
+      ],
       "ROMPE DISCOTECA": [
         {
           "name": "Rompe Discoteca 31 12 2026 - Dj Pool World [DPW]"
@@ -107,6 +127,11 @@
       "THEMASHUP": [
         {
           "name": "TheMashUp 31 12 2026 - Dj Pool World [DPW]"
+        }
+      ],
+      "UNLIMITED LATIN": [
+        {
+          "name": "Unlimited Latin 31 12 2026 - Dj Pool World [DPW]"
         }
       ]
     },
